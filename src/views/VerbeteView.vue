@@ -4,7 +4,10 @@
       <div class="hero-section-mini">
         <div class="header-container mini-nav">
           <span class="nav-title">Concepções de Língua e Texto • PPGLET899</span>
-          <RouterLink to="/" class="voltar-link">&larr; Voltar para a Busca</RouterLink>
+          <span class="nav-links">
+            <RouterLink to="/sobre" class="voltar-link">Sobre</RouterLink>
+            <RouterLink to="/" class="voltar-link">&larr; Voltar para a Busca</RouterLink>
+          </span>
         </div>
       </div>
     </header>
@@ -220,6 +223,12 @@ onMounted(() => carregarVerbeteLocal())
   letter-spacing: 2px;
   color: #94c1cc;
   font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .voltar-link {

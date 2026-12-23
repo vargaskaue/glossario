@@ -20,6 +20,7 @@
             </div>
             <h2 class="logo-discipline">Concepções de Língua e Texto</h2>
             <p class="logo-code">PPGLET899</p>
+            <RouterLink to="/sobre" class="sobre-link">Sobre o glossário</RouterLink>
           </div>
 
         </div>
@@ -27,16 +28,6 @@
     </header>
 
     <main class="editorial-main">
-      <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
-        <h2 id="sobre-titulo" class="sobre-titulo">Sobre o glossário</h2>
-        <p>
-          Este glossário foi construído coletivamente na disciplina Concepções de Língua e de Texto (PPGLET899), do Programa de Pós-Graduação em Letras da Universidade Federal de Santa Maria, sob a orientação das professoras Eliana Rosa Sturza, Vanessa Ribas Fialho e Evellyne Patrícia Figueiredo de Sousa Costa. Reunimos aqui 57 verbetes que expressam diferentes modos de compreender a língua, a linguagem e o texto, das perspectivas enunciativas de Benveniste, Bakhtin e Guimarães à Análise de Discurso, à Sociolinguística Variacionista e à teoria de Coseriu, passando pelo Pensamento Complexo, pela Transdisciplinaridade e pela compreensão da língua como Sistema Adaptativo Complexo.
-        </p>
-        <p>
-          Optamos por um formato hipertextual porque os conceitos não existem isolados. Cada verbete se liga a outros, e o grafo de conceitos torna visíveis as aproximações, os contrastes e as tensões entre as teorias. Convidamos quem nos lê a percorrer o glossário de modo não linear, construindo o próprio caminho entre os verbetes. Por se tratar de um Recurso Educacional Aberto, o material pode ser usado, compartilhado e adaptado para fins não comerciais, com a devida citação da autoria.
-        </p>
-      </section>
-
       <div class="search-wrapper">
         <input 
           v-model="busca"
@@ -297,27 +288,21 @@ onMounted(() => {
   flex: 1;
 }
 
-.sobre {
-  margin-bottom: 60px;
-  padding-bottom: 40px;
-  border-bottom: 1px solid #ddd;
+.sobre-link {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  padding-bottom: 2px;
 }
 
-.sobre-titulo {
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
-  font-size: 1.8rem;
-  color: #0f4c5c;
-  margin: 0 0 20px 0;
-}
-
-.sobre p {
-  font-family: 'Lora', serif;
-  font-size: 1.05rem;
-  line-height: 1.75;
-  color: #333;
-  margin: 0 0 16px 0;
-  overflow-wrap: break-word;
+.sobre-link:hover {
+  border-bottom-color: #ffffff;
 }
 
 .search-wrapper {

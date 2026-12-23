@@ -11,6 +11,11 @@ const router = createRouter({
       component: HomeView
     },
     {
+      path: '/sobre',
+      name: 'sobre',
+      component: () => import('../views/AboutView.vue')
+    },
+    {
       path: '/verbete/:id',
       name: 'verbete',
       component: VerbeteView
